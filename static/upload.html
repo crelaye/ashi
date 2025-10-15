@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Upload Video | Greater Treasures & Pearls Ministries</title>
+  <link rel="stylesheet" href="./upload.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+
+  <div id="hom">    
+    <div class="info-section">
+      <h2>Greater Treasures & Pearls Ministries</h2>
+      <h4 id="oik">Welcome, Ajibade Bello</h4>
+      <p class="sub-text">Upload a video to the home page for your viewers.</p>
+    </div>
+    <div class="form-section">
+      <form id="uploadForm" enctype="multipart/form-data" method="post">
+        <label>
+          Video Title
+          <input type="text" name="title" placeholder="Enter video title" required />
+        </label>
+
+        <label>
+          Description
+          <textarea name="description" placeholder="Short video description" rows="4"></textarea>
+        </label>
+
+        <label>
+          Upload Video
+          <input type="file" name="video" accept="video/*" required />
+        </label>
+        
+        <label>
+          Duration
+          <input type="text" name="duration" placeholder="e.g., 00:05:32" required />
+        </label>
+
+        <button type="submit" id="btn">Upload</button>
+      </form>
+    </div>
+  </div>
+<div id="homes">
+  <div class="video-gallery">
+  <h3 id="upl">Uploaded Videos</h3>
+  <div id="sed" class="videos-wrapper"></div>
+  <div class="pagination-buttons">
+  <button id="prevBtn"><i class="fa-solid fa-arrow-left"></i></button>
+  <button id="nextBtn"><i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</div><br>
+<div id="prayQuestContainer">
+  <section id="pray">
+      <h3 class="section-title">Prayer Requests</h3>
+      <div style="margin-bottom:20px;" id="prayDiv" class="content-list"></div>
+  <div class="pagination-buttons">
+  <button id="prevPrayers">Previous</button>
+  <button id="nextPrayers">Next</button>
+</div>
+  </section>
+  <section id="quest">
+      <h3 class="section-title">Questions</h3>
+      <div style="margin-bottom:20px;" id="questDiv" class="content-list"></div>
+      <div class="pagination-buttons">
+  <button id="prevQuestions">Previous</button>
+  <button id="nextQuestions">Next</button>
+</div>
+  </section>
+</div>
+</div>
+<!--
+<div id="video-grid">
+  <video id="localVideo" autoplay playsinline muted controls></video>
+    </div>
+      <div id="controls">
+        <button id="joinBtn">Join Room</button>
+        <button id="muteBtn">Mute</button>
+        <button id="videoBtn">Stop Video</button>
+        <button id="endCallBtn">End Call</button>
+        <button id="checkHostBtn">Check</button>
+        <button id="camBtn">Camera Off</button>
+        <button id="leaveBtn">Leave Room</button>
+        <p id="stay"></p>
+          <div id="statusMessage">Waiting to join a room...</div>
+      </div>-->
+<script src="./upload.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Fonts & Base */
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to right, #f6f9fc, #e3efff);
+    color: #333;
+    min-height: 100vh;
+    padding: 2rem;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  /* Dark mode */
+  body.dark {
+    background: #121212;
+    color: #eee;
+  }
+
+  body.dark input,
+  body.dark textarea {
+    background-color: #222;
+    border-color: #555;
+    color: #eee;
+  }
+
+  /* Container */
+  #hom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    padding: 3rem;
+    max-width: 1000px;
+    width: 100%;
+    gap: 3rem;
+  }
+
+  body.dark #hom {
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 20px rgba(255 255 255 / 0.1);
+  }
+
+  .info-section {
+    flex: 1 1 280px;
+  }
+
+  h2 {
+    font-size: 42px;
+    font-weight: 300;
+    color: inherit;
+    line-height: 1.2;
+    animation: fadeIn 1.2s ease-in;
+  }
+
+  #oik {
+    color: crimson;
+    margin: 1rem 0;
+    font-size: 20px;
+    font-weight: 400;
+    animation: fadeIn 1.4s ease-in;
+  }
+
+  .sub-text {
+    font-size: 16px;
+    color: #666;
+    margin-top: 0.5rem;
+    animation: fadeIn 1.6s ease-in;
+  }
+
+  body.dark .sub-text {
+    color: #aaa;
+  }
+
+  .form-section {
+    flex: 1 1 300px;
+    animation: fadeIn 1.8s ease-in;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    flex-direction: column;
+  }
+
+  body.dark label {
+    color: #ccc;
+  }
+
+  input[type="text"],
+  input[type="file"],
+  textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fefefe;
+    transition: all 0.3s ease;
+    color: #000;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  input:focus,
+  textarea:focus {
+    border-color: #005bbb;
+    box-shadow: 0 0 5px rgba(0, 91, 187, 0.2);
+    outline: none;
+  }
+
+  body.dark input[type="text"]:focus,
+  body.dark textarea:focus {
+    border-color: #3399ff;
+    box-shadow: 0 0 8px rgba(51, 153, 255, 0.4);
+  }
+
+  #btn {
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    width: 60%;
+    margin: 1rem auto 0 auto;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  #btn:hover {
+    background: white;
+    color: black;
+    border: 1px solid black;
+    transform: translateY(-3px);
+    animation: btnHover 1s infinite ease-in-out alternate;
+  }
+
+  /* Video gallery */
+  #homes {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    max-width: 1000px;
+  }
+
+  .video-gallery {
+    margin-left: 20px;
+    margin-bottom: 50px;
+  }
+
+  #upl {
+    margin-left: 0;
+    margin-bottom: 30px;
+    font-weight: 500;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+  }
+
+  .videos-wrapper {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    max-width: 100%;
+    min-height: 200px;
+    padding-bottom: 0.5rem;
+  }
+
+  .videos-wrapper::-webkit-scrollbar {
+    height: 8px;
+  }
+  .videos-wrapper::-webkit-scrollbar-thumb {
+    background-color: #007bff88;
+    border-radius: 10px;
+  }
+
+  .videos-wrapper video {
+    flex: 0 0 30%;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    background: #eee;
+    max-width: 100%;
+    height: auto;
+  }
+
+  body.dark .videos-wrapper video {
+    background: #333;
+  }
+
+  .pagination-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+
+  .pagination-buttons button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  .pagination-buttons button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+  }
+
+  /* Prayer & Questions container */
+  #prayQuestContainer {
+    display: flex;
+    flex-direction: row;
+    margin-left: 50px;
+    gap: 100px;
+  }
+
+  #pray,
+  #quest {
+    width: 80%;
+  }
+
+  .section-title {
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .content-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .pagination-buttons {
+    margin-top: 0.5rem;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes btnHover {
+    0% {
+      background-color: bisque;
+      color: gold;
+    }
+    50% {
+      background-color: transparent;
+      color: blue;
+    }
+    100% {
+      background-color: gold;
+      color: white;
+    }
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    #hom {
+      flex-wrap: wrap;
+      padding: 2rem;
+    }
+
+    #delBtn {
+    width: 50%;         /* slightly smaller width on medium screens */
+    max-width: none;
+  }
+
+    #prayQuestContainer {
+      margin-left: 0;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    #pray,
+    #quest {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    #hom {
+      flex-direction: column;
+      padding: 2rem;
+    }
+
+    h2,
+    h4,
+    .sub-text {
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+    }
+
+    .videos-wrapper {
+      flex-direction: column;
+      overflow-x: visible;
+      align-items: center;
+    }
+
+    .videos-wrapper video {
+      width: 100% !important;
+      flex: none;
+      margin-bottom: 1rem;
+    }
+
+      #delBtn {
+    width: 80%;         /* wider on smaller screens for easy tap */
+    padding: 12px;
+    font-size: 14px;
+    margin-left: auto;  /* center horizontally */
+    margin-right: auto;
+  }
+
+  input[type="text"],
+  input[type="file"],
+  textarea {
+    width:80%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fefefe;
+    transition: all 0.3s ease;
+    color: #000;
+  }
+  }
+
+  #delBtn {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  width: 60%;          /* default width on desktop */
+  max-width: 300px;    /* limit max width */
+  margin: 1rem auto 10px auto;  /* centered with margin */
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+/* Hover effect */
+#delBtn:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+  transform: translateY(-3px);
+  animation: btnHover 1s infinite ease-in-out alternate;
+}
+
+@media (max-width: 480px) {
+  #delBtn {
+    width: 90%;         /* nearly full width on small phones */
+    padding: 10px;
+    font-size: 13px;
+  }
+}

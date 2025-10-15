@@ -1,0 +1,224 @@
+/* Reset & base setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, #f6f9fc, #e3efff);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Container */
+#hom {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 3rem;
+  max-width: 1000px;
+  width: 100%;
+  gap: 3rem;
+  flex-wrap: wrap;
+  background:  linear-gradient(to right, #f6f9fc, #e3efff);
+}
+
+/* Left section */
+#uyt {
+  flex: 1;
+  min-width: 280px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 48px;
+  font-weight: 100;
+  color: #222;
+  line-height: 1.2;
+  animation: fadeIn 1.2s ease-in;
+}
+
+#oik {
+  color: crimson;
+}
+
+/* Right section */
+#ho2 {
+  flex: 1;
+  min-width: 300px;
+  margin-top: 20px;
+}
+
+h4 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+  animation: fadeIn 1.5s ease-in-out;
+  text-align: center;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  animation: fadeIn 1.7s ease-in-out;
+  width: 100%;
+}
+
+form p {
+  text-align: center;
+  font-size: 15px;
+  color: #444;
+}
+
+label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="password"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fefefe;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #005bbb;
+  box-shadow: 0 0 5px rgba(0, 91, 187, 0.2);
+  outline: none;
+}
+
+/* Button */
+button {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+button:hover {
+  background: white;
+  color: black;
+  border: 1px solid black;
+  transform: translateY(-3px);
+  animation: btnHover 1s infinite ease-in-out alternate;
+}
+
+/* Info message */
+#infor {
+  text-align: center;
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes btnHover {
+  0% {
+    background-color: bisque;
+    color: gold;
+  }
+
+  50% {
+    background-color: transparent;
+    color: blue;
+  }
+
+  100% {
+    background-color: gold;
+    color: white;
+  }
+}
+
+@media (max-width: 1024px) {
+  #hom {
+    flex-direction: column;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+
+  h4 {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 34px;
+  }
+
+  h4 {
+    font-size: 18px;
+  }
+
+  #hom {
+    padding: 1.5rem;
+  }
+
+  input, button {
+    font-size: 14px;
+  }
+}
+
+/* Smallest devices */
+@media (max-width: 480px) {
+  h2 {
+    font-size: 28px;
+  }
+
+  h4 {
+    font-size: 16px;
+  }
+
+  input {
+    padding: 10px;
+  }
+
+  button {
+    padding: 12px;
+  }
+}

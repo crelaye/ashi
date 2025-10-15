@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+MX+Guides&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./home.css"/>
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+    <div id="hamburger">
+  <button id="bars" onclick="toggleNav()">
+    <i class="fa-solid fa-bars" id="owr"></i>
+  </button>
+</div>
+<div id="overlay"></div>
+    <nav id='weq'>
+        <ul>
+            <a href="./home.html"><li>HOME</li></a>
+            <a href="./pay.html"><li>TITHES & OFFERINGS</li></a>
+            <a href="./login.html"><li>LOGIN</li></a>
+            <a href="./qp.html"><li>QUESTIONS & PRAYER POINTS</li></a>
+        </ul>
+    </nav>
+    <div class="main-container">
+        <h3 id="tal">Welcome, <span id="name"></span></h3>
+        <section>
+            <span id="may">Major Ajibade Saheed Bello,<br>The General Overseer of Greater Treasures and Pearls Ministry</span>
+        </section>
+
+        <section>
+            <p id="jes">Jesus Christ the same yesterday, today and forever. <br>Hebrews 13:8</p>
+        </section>
+
+        <span id="span1">Our Videos</span>
+        <section id="sec1">
+            <div id="video-container"></div>
+            <div id="qwt">
+            <button id="prevBtn"><i class="fa-solid fa-arrow-left"></i></button>
+            <button id="nextBtn"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+<span id="span2">Share your Testimonies</span><hr id="eht">
+<section id="testimony-section">
+<form id="testimony-form">
+  <div class="input-row">
+    <textarea placeholder="Write a testimony..." id="arew" rows="3" name="arew"></textarea>
+    <input type="file" id="photo" accept="image/*" style="display: none;" name="photo"/>
+    <button id="btn1" type="submit"><i class="fa-solid fa-paper-plane"></i> Post</button>
+    <p id="doi"></p>
+  </div>
+</form>
+<section>
+  <button id="seet">See Testimonies</button>
+  <p id="mss"></p>
+  <div id="secT"></div>
+  <p style="text-align: center; margin-top: 2rem;">
+    <button id="loadMoreBtn" style="display:none;">Show More Comments</button>
+    Offering and tithe? <a href="./pay.html" target="_blank">Give now</a>
+  </p>
+</section>
+</section>
+<section id="secT" style="display: none;">
+</section>
+<!--
+        <section>
+            <div style="text-align:center;">
+            </div>
+            <div id="videos"></div>
+            <video id="remoteVideo" autoplay playsinline controls></video>
+            <button id="join">Join Church</button>
+        </section>
+    </div>
+-->
+    <script src="./home.js"></script>
+</body>
+</html>

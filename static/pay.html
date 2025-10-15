@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+MX+Guides&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./pay.css"/>
+</head>
+<body>
+    <h2>Greater Treasure <br><span>&</span><br> Pearls Ministries</h2>
+    <p>Give,and it shall be given unto you,a good measure pressed down,shaken together and running over,shall men give into your bossom.For with the same measure that ye mete withal it shall be given to you again.<br>Luke 6:38.</p>
+            <p id="pls">Please fill in information to proceed</p>
+    <form id="form">
+        <label>Email:
+            <input type="email" id="email" required/>
+        </label>
+        <label>Amount:
+            <input type="text" id="ted" required/> 
+        </label>
+        <button id="sub" type="submit">Pay</button>
+    </form>
+    <p id="roomErr" style="margin-top: 1rem; color: green;"></p>
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+    <script src="./pay.js"></script>
+</body>
+</html>

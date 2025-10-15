@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+MX+Guides&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitcount+Prop+Double+Ink:wght@100..900&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+MX+Guides&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./Reg.css"/>
+</head>
+<body>
+    <div id="hom">
+    <div id="uyt">
+        <h2>GREATER TREASURES <br> <span id="oik">&</span> <br>PEARLS MINISTRIES </h2>
+    </div>
+    <div id="ho2">
+        <h4>Create Account</h4>
+        <form id="form">
+            <label>Firstname:
+                <input type="text" id="fname" required/>
+            </label>
+            <label>Lastname:
+                <input type="text" id="lname" required/>
+            </label>
+            <label>Email:
+                <input type="email" id="emai" required/>
+            </label>
+            <label>Telephone:
+                <input type="text" id="phone" required/>
+            </label>
+            <label>Password:
+                <input type="password" id="pass" required/>
+            </label>
+            <button type="submit">Submit</button>
+            <p id="infor"></p>
+        </form>    
+    </div>
+    </div>
+    <script>
+        const form=document.getElementById('form');
+        form.addEventListener('submit',async(e)=>{
+        e.preventDefault();
+        const fname=document.getElementById('fname').value;
+        const lname=document.getElementById('lname').value;
+        const email=document.getElementById('emai').value;
+        const tele=document.getElementById('phone').value;
+        const pass=document.getElementById('pass').value;
+        console.log(fname,lname,email,tele,pass)
+            const res=await fetch('/reg',{
+                method:"POST",
+                headers:{
+                    'Content-Type':'application/json'
+                },
+                body:JSON.stringify({
+                    fname:fname,
+                    lname:lname,
+                    email:email,
+                    tele:tele,
+                    pass:pass
+                })
+            })
+            const resRes=await res.json();
+            if(!res.ok){
+                return console.error('Error,: ',res.status,res.statusText,res.text);
+            }
+            console.log(resRes)
+            if(resRes.ill){
+                console.log("More than one user can not use the same email...");
+                let infor=document.getElementById('infor');
+                return infor.textContent=`${resRes.ill}`;
+            }
+            console.log("Response loading...");
+            let infor=document.getElementById('infor');
+            infor.textContent=resRes.olp;
+            setTimeout(()=>{
+                console.log("Redirecting...");
+                window.location.href=resRes.red
+            },5000)
+        })
+    </script>
+</body>
+</html>

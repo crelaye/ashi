@@ -1,0 +1,274 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to right, #f6f9fc, #e3efff);
+    color: #333;
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav > ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 40px;
+    list-style: none;
+}
+
+nav > ul > a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+nav > ul > a:hover {
+    color: #005bbb;
+    text-decoration: none;
+}
+
+#okay {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 1.5s ease-in;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+h2 {
+    font-family: 'Inter',sans-serif;
+    font-size: 52px;
+    font-weight: 150;
+    color: #222;
+    padding-top: 60px;
+}
+
+#and {
+    margin-left: 200px;
+    color: red;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 300;
+    color: #555;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+
+#btn {
+    padding: 16px 40px;
+    border-radius: 8px;
+    border: none;
+    background-color: black;
+    color: red;
+    font-weight: bold;
+    margin-left: 150px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 30px;
+}
+
+#btn:hover {
+    transform: translateY(-3px);
+    background-color: transparent;
+    animation: gol 0.8s;
+    animation-delay: 0.4s;
+    animation-iteration-count:infinite;
+    animation-timing-function: ease-in-out;
+}
+#eds{
+    text-decoration: none;
+}
+
+@keyframes gol {
+    0%{
+        background-color:bisque;
+        color: gold;
+    }
+
+    50%{
+        background-color: transparent;
+        color: blue;
+    }
+
+    100%{
+        background-color: gold;
+        color: white;
+    }
+}
+
+footer {
+    background-color: #f0f4f8;
+    padding: 40px;
+    margin-top: 80px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+#typ {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+#oi {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+
+#oi > li > a {
+    text-decoration: none;
+    color: #444;
+    font-size: 22px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#oi > li > a:hover {
+    color: #ff4081;
+    transform: scale(1.2);
+}
+
+#butterfly-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    h2 {
+        font-size: 40px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    #and {
+        margin-left: 100px;
+    }
+
+    #btn {
+        margin-left: 80px;
+    }
+
+  nav {
+    padding: 15px 20px; /* reduce nav padding */
+  }
+
+  h2 {
+    padding-top: 30px; /* reduce space above heading */
+  }
+
+  #btn {
+    margin-left: 40px; /* reduce side margin */
+    margin-top: 20px;  /* reduce top margin */
+  }
+
+  footer {
+    padding: 30px 20px; /* reduce footer padding */
+    margin-top: 40px;   /* reduce top margin */
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+    nav > ul {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 20px;
+    }
+
+    #okay {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    #and {
+        margin-left: 0;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    #btn {
+        margin-left: 0;
+    }
+
+    #oi {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    nav {
+        padding: 15px 20px;
+    }
+
+    nav > ul {
+        align-items: flex-start;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 14px;
+    }
+
+    #btn {
+        width: 80%;
+        margin: 20px auto 0 auto;
+        display: block;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+    #oi {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
